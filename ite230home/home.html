@@ -1,0 +1,186 @@
+<!-- html Part5 from W3schools-->
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <!-- Responsive design meta tag -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Salem State University</title>
+        <style>
+
+        </style>
+        
+        <link rel="stylesheet" href="css/stylesheet.css">
+        <!-- Favicon link -->
+        <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+        <!-- UserWay Accessibility Widget -->
+        <script src="https://cdn.userway.org/widget.js" data-account="iqeOS2igim"></script>
+
+        <!-- Google Translate -->
+        <script type="text/javascript">
+            function googleTranslateElementInit() {
+                new google.translate.TranslateElement({pageLanguage: 'en'}, 'google_translate_element');
+            }
+        </script>
+        <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    </head>
+    <!-- start of comment: The body of HTML starts below :end of comments-->
+    <body>
+
+        <header>
+            <div class="navbar">
+                <nav>
+                    <ul>
+                        <li><a href="htmlPart6.html">Home</a></li>
+                        <li><a href="computers.html">Computers</a></li>
+                        <li><a href="coffee.html">Coffee</a></li>
+                        <li><a href="phone.hmtl">Phone</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <h1 id="top">Welcome to <em>Fall 2025</em></h1>
+
+        <div id="google_translate_element"></div>
+
+        <h2>Your Screen Size:</h2>
+
+        <p id="screenSize"></p>
+
+        <script>
+            function updateScreenSize() {
+            const width = window.innerWidth;
+            const height = window.innerHeight;
+            document.getElementById("screenSize").textContent = `${width} x ${height} pixels`;
+            }
+
+            // Run on page load
+            updateScreenSize();
+
+            // Update dynamically when user resizes the window
+            window.addEventListener("resize", updateScreenSize);
+        </script>
+
+        <!-- Demo javascript -->
+         <div id="js"></div>
+         <script>
+            document.getElementById("js").innerHTML = "Hello JavaScript!"; 
+         </script>
+         
+
+        <p><b><bdo dir="rtl">We are learning to create a website</b></bdo></p>
+        <pre><strong>It's fun learning about HTML</strong></pre>
+        
+        <h3>We love water. Have lots of H<sub>2</sub>O<sup>'</sup>s every day.</h3>
+        
+        <a href="https://www.salemstate.edu/" target ="_blank" title="Go to Salem State University's home page">
+        <i>Salem State University Home Page</i><abbr title="Salem State University">SSU</abbr> </i></a>
+        
+        <!-- Make an email link-->
+        <p>Any questions, please <a href="mailto:someone@example.com" target="_blank"">Send email</a></p>
+        <!-- Make a button link-->
+        <button onclick="document.location='https://google.com'">Open Google</button>
+
+
+        <hr/>
+        
+        <hr/>
+        <!-- Make a table-->
+        <table>
+            <caption>Information</caption>
+            <tr>
+                <th>Courses</th>
+                <th>Commute</th>
+                <th>Fitness</th>
+                <th>Meals</th>
+                <th>Events</th>
+                <th>Contact</th>
+            </tr>
+            <tr>
+                <td>ITE 230: Web Systems</td>
+                <td>Yes</td>
+                <td>O'Keefe Gym</td>
+                <td>North Campus Dining</td>
+                <td>Open House on 10/5/2025</td>
+                <td>contact@salemstate.edu</td>
+            </tr>
+            <tr>
+                <td>ITE 215: Computer Networks</td>
+                <td>Yes</td>
+                <td>O'Keefe Gym</td>
+                <td>North Campus Dining</td>
+                <td>Halloween on 10/31/2025</td>
+                <td>(978)542-6000</td>
+            </tr>
+        </table>
+        <hr/>
+
+        <h1><mark>Courses</mark></h1>
+        <h2>Commute</h2>
+        <h3 >Fitness</h3>
+        <h4>Meals</h4>
+        <h5>Events</h5>
+        <h6>Contact</h6>
+        <br/>
+        <address>
+            352 Lafayette St, Salem, MA 01970<br/>
+        </address>
+        <hr/>
+
+            <!-- create ordered and unordered lists -->
+             <!-- ordered list -->
+              <h1> Ordered list: Students in ITE 230/CSC 278</h1>
+             <ol>
+                <li>Joe</li>
+                <li>John</li>
+                <li>Siyeon</li>
+                <li>Danh</li>
+             </ol>
+
+            <!-- unordered list -->
+             <h1> Assignment Categories in ITE 230/CSC 278</h1>
+                <ul>
+                    <li>Labs</li>
+                        <!-- nested unordered list -->
+                        <ul>
+                            <li>Projects</li>
+                            <li>Homwork</li>
+                            <li>Review Sessions</li>
+                        </ul>
+                    <li>Midterm</li>
+                    <li>Final Exam</li>
+                    <li>Bonus</li>
+                </ul>
+
+        <br/>
+        <section>
+            <p>Here is a quote from WWF's website:</p>
+
+            <blockquote cite="http://www.worldwildlife.org/who/index.html">For 60 years, <cite>WWF</cite> has worked to help people and nature thrive. As the world's leading
+            conservation organization, WWF works in nearly 100 countries. At every level, we 
+            collaborate with people around the world to develop and deliver innovative solutions 
+            that protect communities, wildlife, and the places in which they live.</blockquote>
+
+            <p>WWF's goal is to: <q>Build a future where people live in harmony with nature.</q></p>
+
+            <p>The <abbr title="World Health Organization">WHO</abbr> was founded in 1948.</p>
+
+
+        </section>
+        <a href="https://www.salemstate.edu/" target ="_blank">
+            <img src="images/Salem_State_University_logo.svg.png" alt="Salem State University"/>
+        </a>
+        <br/>
+        <br/>
+
+        <!-- Create a containerfor layout changes-->
+         <div class="container">
+            
+         </div>
+
+        <a href="#top"><del>Back to Top</del></a>
+    </body>
+</html>

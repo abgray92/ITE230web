@@ -1,0 +1,138 @@
+/* filename: stylesheet.css */
+/* description: linking this file in htmlPart4.html */
+
+body {background-color: aliceblue;}
+
+h1 {color: blue; text-align: center;}
+
+p {background-color: #dbd643;}
+
+pre {background-color: rgb(210, 200, 200);}
+
+h2 {font-family: verdana;}
+
+h3 {color: hsl(50, 100, 50); font-family: courier; border:3px solid purple;}
+
+h4 {border:3px dashed orange;}
+
+h5 {font-size: 100%; 
+    border:3px outset white;}
+
+h6 {font-size: 200%;}
+
+img {max-width: 100%; 
+    height: auto;
+    float: right;}
+
+
+a:link {
+  color: green;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:visited {
+  color: pink;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:hover {
+  color: red;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+a:active {
+  color: yellow;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+table, th, td {
+  border: 1px solid black;
+  border-radius: 20px;
+  text-align: center;
+  padding: 10px;
+  margin: auto;
+  overflow: auto;
+}
+
+table {
+  width: auto;
+  max-width: 80%;
+}
+
+tr:nth-child(even) {background-color: orange;}
+tr:nth-child(odd) {background-color: lightgrey;}
+tr:hover {background-color: turquoise}
+
+ul {list-style-type: square;}
+
+.navbar {
+  margin-bottom: 20px;
+  display: flex;
+}
+
+nav ul{
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333333;
+}
+
+nav li{
+  float: left;
+  margin: 5px;
+}
+
+nav li a{
+  display: block;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+nav li a:hover{
+  background-color: #111111;
+}
+
+ol {list-style-type: upper-alpha;}
+
+iframe {
+  border: 3px solid black; 
+  border-radius: 20px; 
+  margin: auto; 
+  display: inline-block;
+  width: auto;
+  height: auto;
+}
+
+p {
+  font-size: 3vw;
+}
+
+@media only screen and (maxwidth: 480px){
+
+}
+
+@media only screen and (min-width: 481px){
+  
+}
+
+@media only screen and (min-width: 769px){
+  
+}
+
+@media only screen and (max-width: 1025px){
+  h3{color: mediumslateblue;
+    font-size: 3vw;}
+
+}
+
+#container {
+  width: 100%;
+  height: auto;
+  border: 4px dashed darkblue;
+}
